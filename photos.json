@@ -8,6 +8,7 @@
    "link": "https://www.tiktok.com/@batmandarkness_/video/7715216723758075157?lang=pt-BR&q=CLOUDEEEEEEEEEE&t=1796784065137"
  },
  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPIvyP7bzQUoeulA6Ql81GfPe19W_y2NMYC7YZIZxhlQ&s": {
+    "type": "server",
     "name": "bistecone",
     "version": "1",
     "modpack": "https://cdn.modrinth.com/data/5FFgwNNP/versions/YQpPe5Iu/Cobblemon%20Official%20Modpack%20%5BFabric%5D%201.8.4.mrpack?mr_download_reason=standalone",
